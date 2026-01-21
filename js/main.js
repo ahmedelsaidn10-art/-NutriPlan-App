@@ -1231,3 +1231,22 @@ function click_log_meal_btn_2() {
 
 
 }
+
+const sidebar = document.getElementById("sidebar");
+const openBtn = document.getElementById("header-menu-btn");
+const closeBtn = document.getElementById("sidebar-close-btn");
+
+// فتح السايدبار
+openBtn.addEventListener("click", () => {
+  sidebar.classList.add("open");
+  console.log('sidebar opened');
+});
+
+// غلق السايدبار
+closeBtn.addEventListener("click", () => {
+  sidebar.classList.remove("open");
+  console.log('sidebar closed');
+});
+
+
+
